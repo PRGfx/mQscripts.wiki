@@ -1,1 +1,1 @@
-Welcome to the mQscripts wiki!
+This wiki contains documentations for ManiaScript libraries in this repository.
