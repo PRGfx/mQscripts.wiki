@@ -8,13 +8,13 @@ mQ.Script.txt
   
 Functions
 ----
-**Text typeof(CMlControl c)**  
+**Text mQ_Typeof(CMlControl c)**  
 Returns `CMlQuad`, `CMlLabel`, etc. matching the given CMlControl.  
   
-**CMlFrame Parent(CMlControl control)**  
+**CMlFrame mQ_Parent(CMlControl control)**  
 Returns the parent frame of the given CMlControl.  
   
-**Boolean isChildOf(CMlControl control, CMlFrame parent[, Boolean recursive=True])**  
+**Boolean mQ_IsChildOf(CMlControl control, CMlFrame parent[, Boolean recursive=True])**  
 Returns whether the given *control* is child of the CMlFrame *parent*. If *recursive* is set to `False`, *control* has to be a direct child of the given *parent*.  
   
 **CMlControl[] mQ(Text selector[, CMlFrame root=Page.MainFrame])**  
@@ -36,13 +36,13 @@ For more information about these read the [jQuery reference](http://api.jquery.c
   
   
 ### Attribute-Functions  
-You can use `Hide(Void), Show(Void), PosnX(Real), PosnY(Real), PosnZ(Real), RelativePosition(Vec3), Scale(Real), Size(Vec2), SetText(Text)` on sets of elements like below. They return the given set of elements so you can concatenate them:  
+You can use `mQ_Hide(Void), mQ_Show(Void), mQ_PosnX(Real), mQ_PosnY(Real), mQ_PosnZ(Real), mQ_RelativePosition(Vec3), mQ_Scale(Real), mQ_Size(Vec2), mQ_SetText(Text)` on sets of elements like below. They return the given set of elements so you can concatenate them:  
 ```javascript
-PosnX(5., PosnZ(12., mQ(".myelements")));
+mQ_PosnX(5., PosnZ(12., mQ(".myelements")));
 ```
 
 ### Other  
-**Boolean isOver(CMlControl[] controls), Boolean isOver(CMlControl control)**  
+**Boolean mQ_IsOver(CMlControl[] controls), Boolean mQ_IsOver(CMlControl control)**  
 Returns whether the cursor is currently above the given elements. This can be used if you want to prevent a loss of focus, if the cursor focuses a button within a container. You may check on MouseOut events if the cursor is still above the element it just left.
 
 Selectors
@@ -55,10 +55,3 @@ A selector part may be of these three parts:
   Parts led by a . will be interpreted as class names.
 * `TagName`
   Elements with leading letters will be interpreted as tag name. These are lowecase and will be `label, quad, frame, ...`.
-
-
-Known Bugs
-----
-* In some cases the root specifier in the mQ-function won't have any effect.
-* In rare cases class selectors won't return the right results.
-* mQAdd and mQNot produce [errors](https://github.com/PRGfx/mQscripts/issues/1)
