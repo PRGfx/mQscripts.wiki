@@ -1,5 +1,7 @@
 Deterministic finite automaton ([wikipedia](http://en.wikipedia.org/wiki/Deterministic_finite_automaton))
 
+**File:** DFA.Script.txt
+
 Usage
 ----
 In the following I will use this example graph:  
