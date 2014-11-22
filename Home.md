@@ -3,4 +3,5 @@ This wiki contains documentations for ManiaScript libraries in this repository.
 * [mQ](https://github.com/PRGfx/mQscripts/wiki/mQ) - DOM traversion
 * [TextExt](https://github.com/PRGfx/mQscripts/wiki/TextExt) - Extensional Text modification functions
 * [Time](https://github.com/PRGfx/mQscripts/wiki/Time) - Functions for Time and Date
+* [TStack](https://github.com/PRGfx/mQscripts/wiki/TStack) - A stack implementation for Text values
 * [Cookie](https://github.com/PRGfx/mQscripts/wiki/Cookie) - An easy way to manage persistent variables
