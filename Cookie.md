@@ -8,15 +8,17 @@ Cookie.Script.txt
 
 ## Usage
 ### Setting a Cookie
-The function *Cookie* expects a Text identifier, a value of type Text, Integer, Real, Vec2, Vec3 or Boolean and an Integer timeout.
+The function *Cookie* expects a Text identifier, a value of type Text, Integer, Real, Vec2, Vec3 or Boolean and an Integer timestamp as timeout.
 ```javascript
-Cookie("foo", "bar", 60 * 24);
+Cookie("foo", "bar", Time_Timestamp() + 60 * 24);
 ```
-This sets the cookie "foo" with value "bar" for the next 24 hours.
+This sets the cookie "foo" with value "bar" for the next 24 hours.  
+Alternatively you could set the timeout to a certain date with [Time_Timestamp(year, month, day, hour, minute, second)](https://github.com/PRGfx/mQscripts/wiki/Time).
 
 If you set the timeout to 0, the cookie will only be available during this session, meaning it is invalid for the next start of ManiaPlanet, but valid until then.
 
 ### Getting a Cookie Value
+With `Boolean Cookie_Exists("foo")` you can check if the requested cookie is set.  
 You can basically use `Cookie("foo");` to get a Text representation of your stored value, or you can use one of the following functions according to your needs:
 - CookieT (Text)
 - CookieR (Real)
