@@ -5,3 +5,5 @@ This wiki contains documentations for ManiaScript libraries in this repository.
 * [Time](https://github.com/PRGfx/mQscripts/wiki/Time) - Functions for Time and Date
 * [TStack](https://github.com/PRGfx/mQscripts/wiki/TStack) - A stack implementation for Text values
 * [Cookie](https://github.com/PRGfx/mQscripts/wiki/Cookie) - An easy way to manage persistent variables
+* [DFA](https://github.com/PRGfx/mQscripts/wiki/DFA) - An implementation of a Deterministic Finite Automaton
+* [NFA](https://github.com/PRGfx/mQscripts/wiki/NFA) - An implementation of a Nondeterministic Finite Automaton
