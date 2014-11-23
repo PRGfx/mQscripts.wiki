@@ -49,7 +49,7 @@ DFA_SetStart(myDFA, s1);
 ```
 
 ### 6. Validating an Input Sequence
-Not that the automaton is set up, we can test it with a sequence of inputs. Since the whole thing is based on strings and we have the possibility to use longer inputs for transitions, we have to validate an array of strings.
+Now that the automaton is set up, we can test it with a sequence of inputs. Since the whole thing is based on strings and we have the possibility to use longer inputs for transitions, we have to validate an array of strings.
 ```javascript
 declare Boolean matches;
 matches = DFA_Evaluate(myDFA, [i0, i0, i1]); // True
