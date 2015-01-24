@@ -8,3 +8,4 @@ This wiki contains documentations for ManiaScript libraries in this repository.
 * [DFA](https://github.com/PRGfx/mQscripts/wiki/DFA) - An implementation of a Deterministic Finite Automaton
 * [NFA](https://github.com/PRGfx/mQscripts/wiki/NFA) - An implementation of a Nondeterministic Finite Automaton
 * [Ripple](https://github.com/PRGfx/mQscripts/wiki/Ripple) - This library implements the ripple effect on google's material design buttons.
+* [JSON](../JSON) - This library offers basic functionality to parse JSON strings.
