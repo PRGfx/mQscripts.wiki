@@ -6,6 +6,8 @@ This library implements the ripple effect on google's material design buttons.
 **File**  
 Ripple.Script.txt  
 
+A demo is available at the manialink [zockaml?demo=ripple](maniaplanet:///:zockaml?demo=ripple).
+
 ## Usage
 ### Creating the markup
 Since Maniascript doesn't have the possibility to add DOM elements dynamically, we have to do a bit on our own:
