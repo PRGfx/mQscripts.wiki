@@ -2,7 +2,7 @@
 ![](img/material_input_layout.jpg)
 ![](img/material_input_disabled.jpg)
 # Usage
-Reuires Material_Base.Script.txt. Read for more information.
+Requires [Material_Base.Script.txt](Material_Base.md).
 
 ## Required Markup
 Paste this line once in your Manialink:
@@ -92,8 +92,8 @@ Material_Input_PlaceholderValue("Material_Input_SomeName", "some value");
 
 ```javascript
 // Get the current hint value
-Material_Input_PlaceholderValue("Material_Input_SomeName");
+Material_Input_HintValue("Material_Input_SomeName");
 // Set a value for the hint
 // Note that a hint xml element has to exist!
-Material_Input_PlaceholderValue("Material_Input_SomeName", "some value");
+Material_Input_HintValue("Material_Input_SomeName", "some value");
 ```
