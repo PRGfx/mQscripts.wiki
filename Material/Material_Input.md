@@ -1,6 +1,6 @@
 **Note:** It only works with manialink version 2 at the moment!
-![](../img/material_input_layout.jpg)
-![](../img/material_input_disabled.jpg)
+![](img/material_input_layout.jpg)
+![](img/material_input_disabled.jpg)
 # Usage
 Reuires Material_Base.Script.txt. Read for more information.
 
