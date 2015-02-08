@@ -2,7 +2,7 @@
 ![Image of the switches](img/material_switch.jpg)
 
 # Usage
-Requires [Material_Base.Script.txt](Material_Base.md).
+Requires [Material_Base.Script.txt](Material_Base).
 
 ## Required Markup
 For each switch you have to create the following elements:

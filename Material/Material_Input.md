@@ -2,7 +2,7 @@
 ![](img/material_input_layout.jpg)
 ![](img/material_input_disabled.jpg)
 # Usage
-Requires [Material_Base.Script.txt](Material_Base.md).
+Requires [Material_Base.Script.txt](Material_Base).
 
 ## Required Markup
 Paste this line once in your Manialink:
