@@ -1,5 +1,8 @@
 Provides basic functions and variables used by other UI elements.
 
+## Gameloop
+The only ManiaScript you have to add to your main method is the label `+++Material_GameLoop+++` in your while-loop where all the other plugins are gonna hook in.
+
 ## Math
 ```javascript
 _Material_Math_Max(_Arg1) // Vec2, Vec3, Int3
@@ -36,20 +39,12 @@ Material_ColorPrimary(Vec3 _Color);
 Material_ColorPrimaryDark();
 Material_ColorPrimaryDark(Vec3 _Color);
 ```
+Font Color
+```javascript
+Material_ColorText(Vec3 _BackgroundColor = Material_ColorPrimary());
+// This will return <1., 1., 1.> or <0., 0., 0.> according to the given background brightness
+```
 These colors can be used by different UI elements.
 
 ## Event Handling
 Each gameloop you can iterate over `Material_PendingEvents` and catch custom events. These are `Text[Text]` Arrays with a field `Type`, `Time` and maybe others.
-
-## Gameloop
-You will have to define and call this function:
-```javascript
-Void Material_EventLoop() {
-	Material_PendingEvents = Text[Text][];
-	foreach (Event in PendingEvents) {
-		+++Material_EventLoop+++
-	}
-	+++Material_AnimationLoop+++
-}
-```
-Or you include that code in your own. Note that the variable name `Event` is expectet!

@@ -31,6 +31,7 @@ To initialize the input simply call
 ```javascript
 Material_Input_Create("Material_Input_SomeName");
 ```
+**Alternatively** you can just add the class `Material_Input` to the frame with the input and it will initialize the input automatically.
 
 ## Eventhandling
 Inputs throw three kinds of events:

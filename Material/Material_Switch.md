@@ -19,6 +19,7 @@ To initialize the switch simply call
 ```javascript
 Material_Switch_Create("Material_Switch_SomeName");
 ```
+**Alternatively** you can just add the class `Material_Switch` to the frame  and it will initialize the switch automatically.
 
 ## Eventhandling
 Switches throw the event
