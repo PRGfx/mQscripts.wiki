@@ -82,7 +82,7 @@ Time comes with predefined date formats:
 + **TIME_DATE_MANIAPLANET**  
 "Y/m/d H:i:s" (example: 2014/11/14 10:35:20)
 
-See [http://php.net/manual/en/function.date.php](this list) for explanation of the identifiers.  
+See [http://php.net/manual/en/function.date.php](http://php.net/manual/en/function.date.php) for explanation of the identifiers.  
 
 Timezones
 ---
